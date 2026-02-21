@@ -1,0 +1,10 @@
+title: Why Choose TripSnap?
+description: We make travel spontaneous, easy, and authentic for everyone.
+image: /content/benefits/image.jpg
+items:
+  - title: Test1
+    description: This is Test
+    icon: Map
+  - title: Test2
+    description: This is test
+    icon: Map

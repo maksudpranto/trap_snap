@@ -3,12 +3,14 @@
 @theme {
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
   --font-display: var(--font-outfit), var(--font-sans);
-  
-  --color-primary: #FF5A5F;
-  --color-secondary: #00A699;
-  --color-accent: #FC642D;
-  --color-dark: #484848;
-  --color-light: #767676;
+
+  --color-primary: #10b981;
+  /* Emerald - Fresh & Adventurous */
+  --color-secondary: #0d9488;
+  /* Teal - Trustworthy & Natural */
+  --color-accent: #10b981;
+  --color-zinc-900: #09090b;
+  --color-zinc-800: #18181b;
 }
 
 :root {
@@ -31,7 +33,12 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   font-family: var(--font-display);
 }
 
@@ -47,7 +54,19 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .gradient-text {
-  background: linear-gradient(135deg, #FF5A5F 0%, #FC642D 100%);
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
   -webkit-background-clip: text;
+  background-clip: text;
   -webkit-text-fill-color: transparent;
+}
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
 }

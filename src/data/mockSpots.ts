@@ -1,4 +1,4 @@
-export type Category = 'Food' | 'Culture' | 'Nature' | 'Activities';
+export type Category = 'Food' | 'Culture' | 'Nature' | 'Activities' | 'Viewpoint';
 
 export interface Spot {
   id: string;
@@ -7,7 +7,10 @@ export interface Spot {
   description: string;
   category: Category;
   travelTime: string;
+  duration?: string;
+  budget?: string;
   rating: number;
+  city?: string;
   location: {
     lat: number;
     lng: number;
